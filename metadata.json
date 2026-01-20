@@ -1,0 +1,7 @@
+{
+  "name": "Local Transcriber & Recorder",
+  "description": "A browser-native voice recording application that transcribes speech in real-time without external APIs.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
